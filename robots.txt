@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lan-media.naikyee.com/sitemap.xml
